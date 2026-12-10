@@ -1,0 +1,2 @@
+# AI Tic-Tac-Toe - No external dependencies required
+# Uses only Python standard library (tkinter, threading, time, etc.)
